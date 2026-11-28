@@ -12,6 +12,13 @@ export interface Project {
  */
 export const PROJECTS: Project[] = [
   {
+    name: "WorkWrap",
+    label: "iPhone app",
+    description:
+      "Photo reports for job sites. Take the photos, add a caption to each and send your client a clean PDF in about a minute. No account, no subscription. Coming soon to the App Store.",
+    href: "https://workwrap.app/?ref=gyurisc.com",
+  },
+  {
     name: "Adriatic Atlas",
     description:
       "Croatian beach guide: sand, water quality, facilities and crowd levels for 59 Adriatic beaches. Built from thousands of real visitor reviews.",
@@ -64,11 +71,5 @@ export const PROJECTS: Project[] = [
     label: "Consulting",
     description: "My consulting company, working on AI workflow automation.",
     href: "https://www.kadabra-labs.com/?ref=gyurisc.com",
-  },
-  {
-    name: "gyurisc.com",
-    label: "This site",
-    description: "My personal blog, projects and thoughts.",
-    href: "/",
   },
 ];
