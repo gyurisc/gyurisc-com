@@ -61,12 +61,6 @@ export const PROJECTS: Project[] = [
     href: "https://www.inboxgenie.io/?ref=gyurisc.com",
   },
   {
-    name: "Why Not Start Today",
-    description:
-      "A simple starting page to help fellow indie hackers stay motivated and keep creating.",
-    href: "https://www.whynotstarttoday.com/?ref=gyurisc.com",
-  },
-  {
     name: "Kadabra Labs",
     label: "Consulting",
     description: "My consulting company, working on AI workflow automation.",
