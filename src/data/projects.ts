@@ -15,7 +15,7 @@ export const PROJECTS: Project[] = [
     name: "WorkWrap",
     label: "iPhone app",
     description:
-      "Photo reports for job sites. Take the photos, add a caption to each and send your client a clean PDF in about a minute. No account, no subscription. Coming soon to the App Store.",
+      "Photo reports for job sites. Take the photos, add a caption to each and send your client a clean PDF in about a minute. No account, no subscription.",
     href: "https://workwrap.app/?ref=gyurisc.com",
   },
   {
